@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "6hiOV637",
+  "version": "SzmvuLTi",
   "assets": [
     {
       "hash": "sha256-UfNt7HO/TUaJRqhBNR9VvvVM4H7LuSXXYYT4a9YFB7w=",
@@ -166,7 +166,7 @@ self.assetsManifest = {
       "url": "apple-touch-icon.png"
     },
     {
-      "hash": "sha256-Cmr1XWCFdLrqpiqNAw/xEqALtV0Lt09jOaVQYpbdfZc=",
+      "hash": "sha256-nQwb44MqM0TMJ2yIMLL8LvlOjnstjVXaUdIzLwoFmTY=",
       "url": "css/app.css"
     },
     {
