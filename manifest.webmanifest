@@ -1,0 +1,30 @@
+{
+  "name": "N1 高频词汇",
+  "short_name": "N1词汇",
+  "description": "2200 个 N1 高频词：顺序背诵、随机抽题、错题本，进度自动保存。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EFE9DC",
+  "theme_color": "#EFE9DC",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
