@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "SzmvuLTi",
+  "version": "VqPil7kz",
   "assets": [
     {
       "hash": "sha256-UfNt7HO/TUaJRqhBNR9VvvVM4H7LuSXXYYT4a9YFB7w=",
@@ -58,8 +58,8 @@ self.assetsManifest = {
       "url": "_framework/Microsoft.JSInterop.mdrwoy7t2f.wasm"
     },
     {
-      "hash": "sha256-ccCFTnkRY+OrswGqK4ounNCkKOB2ubssrLap8LfJm+w=",
-      "url": "_framework/N1Pass.bdfbhn79kn.wasm"
+      "hash": "sha256-iJharlvXGGiclWuvAGMOM6ntM2O4GvCsPD7uTva4mJ4=",
+      "url": "_framework/N1Pass.k9e5044r6d.wasm"
     },
     {
       "hash": "sha256-kJQdBK74XD70WMyL0KrynqinygoI+AtMYLrbzwChkRk=",
@@ -146,7 +146,7 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js"
     },
     {
-      "hash": "sha256-XzU/91/cmkpAAdPyrE7UCV5FHgv8q6yTDQURytXUiqo=",
+      "hash": "sha256-Fn5V8FaUR7Tp1q51LURlNRRIvJW0NGE3gdtYWW4TYLc=",
       "url": "_framework/dotnet.js"
     },
     {
